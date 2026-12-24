@@ -1,0 +1,24 @@
+# Java / Maven
+**/target/
+*.class
+*.jar
+*.war
+.idea/
+.vscode/
+*.iml
+
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/terraform.tfvars
+**/*.tfplan
+crash.log
+
+# Local credentials and environment
+.env
+.env.*
+*.pem
+*.key
+kubeconfig
+credentials.json

@@ -1,0 +1,8 @@
+location          = "centralindia"
+project_name      = "bankapp-gitops"
+environment       = "dev"
+system_node_count = 2
+system_node_vm_size = "Standard_D2s_v5"
+
+# Optional: set a version supported by AKS in your selected region.
+# kubernetes_version = "..."
